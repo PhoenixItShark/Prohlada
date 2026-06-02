@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "products": "Products",
+    "benefits": "Why us",
+    "contact": "Contact",
+    "cta": "Quote"
+  },
+  "hero": {
+    "eyebrow": "Industrial refrigeration equipment",
+    "title": "Precision cooling for industrial facilities",
+    "subtitle": "We manufacture industrial refrigerators and freezers for food, pharmaceutical and logistics industries. Engineering precision, service life over 15 years.",
+    "ctaPrimary": "Request a project quote",
+    "ctaSecondary": "Product catalog",
+    "stats": {
+      "models": "serial models",
+      "capacity": "max capacity, m³",
+      "warranty": "years warranty",
+      "projects": "delivered projects"
+    }
+  },
+  "products": {
+    "eyebrow": "Equipment catalog",
+    "title": "Production lines",
+    "subtitle": "Every line passes factory testing and is certified to DSTU and ISO 23953.",
+    "viewAll": "Download full catalog (PDF)",
+    "items": {
+      "industrial": {
+        "category": "Refrigerated cabinets",
+        "name": "PH-I Industrial Refrigerators",
+        "description": "For storage of products and semi-finished goods in retail and production facilities.",
+        "specs": {
+          "temp": "Temperature range",
+          "volume": "Net volume",
+          "power": "Power consumption",
+          "use": "Application"
+        }
+      },
+      "freezer": {
+        "category": "Freezer rooms",
+        "name": "PH-F Freezer Chambers",
+        "description": "Blast freezing and long-term storage. Ideal for meat processing and fish production.",
+        "specs": {
+          "temp": "Temperature range",
+          "volume": "Net volume",
+          "power": "Power consumption",
+          "use": "Application"
+        }
+      },
+      "blast": {
+        "category": "Blast freezers",
+        "name": "PH-B Blast Chillers",
+        "description": "Rapid temperature reduction preserves texture, color and nutritional value of products.",
+        "specs": {
+          "temp": "Temperature range",
+          "volume": "Load per cycle",
+          "power": "Power consumption",
+          "use": "Application"
+        }
+      },
+      "coldroom": {
+        "category": "Cold rooms",
+        "name": "PH-C Modular Cold Rooms",
+        "description": "Sandwich-panel modular design. On-site installation within 5–10 working days.",
+        "specs": {
+          "temp": "Temperature range",
+          "volume": "Chamber volume",
+          "power": "Power consumption",
+          "use": "Application"
+        }
+      }
+    }
+  },
+  "benefits": {
+    "eyebrow": "Why PROHLADA",
+    "title": "An engineering approach to cold",
+    "subtitle": "We don't just sell equipment — we deliver a controlled temperature regime for your production.",
+    "items": {
+      "durability": {
+        "title": "Durability",
+        "description": "AISI 304 stainless steel housing. Compressor equipment rated for 100,000+ hours."
+      },
+      "efficiency": {
+        "title": "Energy efficiency",
+        "description": "A+++ energy class. Inverter compressors cut consumption by up to 35%."
+      },
+      "warranty": {
+        "title": "Warranty & service",
+        "description": "Up to 5 years full warranty. Service teams in 12 regions. 24-hour response."
+      },
+      "certified": {
+        "title": "Certified",
+        "description": "Compliant with EN 16825, ISO 23953, HACCP. Full technical documentation package."
+      },
+      "engineering": {
+        "title": "Custom solutions",
+        "description": "In-house design bureau. Custom engineering delivered in 14 days."
+      },
+      "logistics": {
+        "title": "Turnkey logistics",
+        "description": "Delivery, installation, commissioning and staff training — handled by us."
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Talk to an engineer",
+    "title": "Project quote",
+    "subtitle": "Fill in the form — an engineer will prepare a technical solution and a commercial offer within 1 business day.",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "John Smith",
+      "company": "Company",
+      "companyPlaceholder": "Acme Corp.",
+      "phone": "Phone",
+      "phonePlaceholder": "+1 555 000 0000",
+      "email": "Email",
+      "emailPlaceholder": "info@company.com",
+      "message": "Describe the task",
+      "messagePlaceholder": "Facility type, temperature range, volume, deadlines...",
+      "submit": "Send request",
+      "sending": "Sending...",
+      "success": "Thank you. An engineer will contact you within 24 hours.",
+      "error": "Please check the form fields.",
+      "consent": "By clicking the button you consent to the processing of personal data."
+    },
+    "info": {
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Production address",
+      "hours": "Working hours",
+      "phoneValue": "+380 44 123 45 67",
+      "emailValue": "sales@prohlada.ua",
+      "addressValue": "14 Inzhenerna St., Kyiv",
+      "hoursValue": "Mon–Fri · 09:00–18:00"
+    }
+  },
+  "footer": {
+    "tagline": "Industrial refrigeration equipment. Made in Ukraine.",
+    "company": "Company",
+    "about": "About factory",
+    "career": "Careers",
+    "press": "Press",
+    "products": "Products",
+    "industrial": "Refrigerated cabinets",
+    "freezer": "Freezer chambers",
+    "blast": "Blast freezers",
+    "coldroom": "Cold rooms",
+    "docs": "Documentation",
+    "certificates": "Certificates",
+    "datasheets": "Datasheets",
+    "manuals": "Manuals",
+    "copyright": "© {{year}} PROHLADA. All rights reserved.",
+    "legal": "Privacy policy"
+  },
+  "common": {
+    "scrollToTop": "To top"
+  }
+}
