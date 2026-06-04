@@ -23,7 +23,9 @@ i18n
     },
     fallbackLng: 'ua',
     supportedLngs: ['ua', 'ru', 'en'],
-    nonExplicitSupportedLngs: true,
+    nonExplicitSupportedLngs: false,
+    load: 'languageOnly',
+    cleanCode: true,
     interpolation: { escapeValue: false },
     detection: {
       order: ['localStorage', 'navigator', 'htmlTag'],
@@ -31,5 +33,10 @@ i18n
       lookupLocalStorage: 'prohlada.lang',
     },
   })
+
+const supported = ['ua', 'ru', 'en']
+if (!supported.includes(i18n.language)) {
+  i18n.changeLanguage('ua')
+}
 
 export default i18n
